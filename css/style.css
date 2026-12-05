@@ -334,3 +334,15 @@ footer nav a:last-child{color:#999}
 .mt_tx{font-size:1.4rem;line-height:1.6}
 .mt_tx small{display:block;font-size:1.15rem;color:var(--navy);letter-spacing:.1em}
 .recruit .mini_team+.btn{margin-top:24px}
+
+/* ===== 2026-12 unslop demo ===== */
+.sec_title{margin-bottom:32px}
+.btn.main{background:var(--navy);color:#fff;border-color:var(--navy);border-radius:4px;font-weight:500}
+.btn.main:hover{background:#fff;color:var(--navy)}
+.btn.sub{min-width:0;height:auto;padding:0 0 4px;border:0;border-bottom:1px solid var(--navy);border-radius:0;background:none;font-size:1.5rem}
+.btn.sub:hover{background:none;color:var(--ink);border-color:var(--ink)}
+.works ul.pickup{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px}
+.works ul.pickup>li,.works ul.pickup>li:first-child{padding:32px 0 36px;border-bottom:0;border-top:2px solid var(--navy)}
+.works .solo .main{grid-template-columns:1fr;gap:0}
+.works .solo .txt h3{font-size:2rem}
+@media (max-width:900px){.works ul.pickup{grid-template-columns:1fr}.btn.sub{width:auto}}
