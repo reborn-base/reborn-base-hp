@@ -350,3 +350,7 @@ footer nav a:last-child{color:#999}
 @media (max-width:900px){.copy_s{line-height:1.8}}
 @media (min-width:901px){.copy_s{right:232px}}
 @media (min-width:901px) and (max-height:760px){.copy_h{font-size:4.2rem;top:64px}.copy_s{top:68px}}
+.kinds{margin:0 0 56px}
+.kinds p{font-size:1.3rem;color:var(--sub,#666);margin-bottom:12px}
+.kinds ul{display:flex;flex-wrap:wrap;gap:8px}
+.kinds li{padding:8px 14px;border:1px solid var(--navy);color:var(--navy);font-size:1.4rem;line-height:1.4}
