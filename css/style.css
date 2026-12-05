@@ -88,9 +88,9 @@ header{position:fixed;left:0;top:0;width:var(--nav);height:100%;z-index:100;disp
 .statement .btn{margin-top:44px}
 
 /* photo strip */
-.strip{overflow-x:auto;width:100%;background:#fff;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
-.strip ul{display:flex;width:max-content}
-.strip li{scroll-snap-align:start;width:400px;height:300px;flex:none;margin-right:2px;background:#44443f}
+.strip{overflow:hidden;width:100%;background:#fff}
+.strip ul{display:flex;width:max-content;animation:strip 40s linear infinite}
+.strip li{width:400px;height:300px;flex:none;margin-right:2px;background:#44443f}
 .strip li img{width:100%;height:100%;object-fit:cover}
 @keyframes strip{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
@@ -354,5 +354,4 @@ footer nav a:last-child{color:#999}
 .kinds p{font-size:1.4rem;color:var(--sub,#666);margin-bottom:12px}
 .kinds ul{display:flex;flex-wrap:wrap;gap:8px}
 .kinds li{padding:8px 16px;border:1px solid var(--navy);color:var(--navy);font-size:1.4rem;line-height:1.4}
-.strip{scrollbar-width:thin;scrollbar-color:var(--navy) transparent}
-.strip::-webkit-scrollbar{height:4px}.strip::-webkit-scrollbar-thumb{background:var(--navy)}
+.strip:hover ul{animation-play-state:paused}
