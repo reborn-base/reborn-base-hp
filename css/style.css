@@ -346,3 +346,7 @@ footer nav a:last-child{color:#999}
 .works .solo .main{grid-template-columns:1fr;gap:0}
 .works .solo .txt h3{font-size:2rem}
 @media (max-width:900px){.works ul.pickup{grid-template-columns:1fr}.btn.sub{width:auto}}
+.copy_s{line-height:2.2}
+@media (max-width:900px){.copy_s{line-height:1.8}}
+@media (min-width:901px){.copy_s{right:232px}}
+@media (min-width:901px) and (max-height:760px){.copy_h{font-size:4.2rem;top:64px}.copy_s{top:68px}}
