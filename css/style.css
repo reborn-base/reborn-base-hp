@@ -89,7 +89,7 @@ header{position:fixed;left:0;top:0;width:var(--nav);height:100%;z-index:100;disp
 
 /* photo strip */
 .strip{overflow:hidden;width:100%;background:#fff}
-.strip ul{display:flex;width:max-content;animation:strip 40s linear infinite}
+.strip ul{display:flex;width:max-content;animation:strip 60s linear infinite}
 .strip li{width:400px;height:300px;flex:none;margin-right:2px;background:#44443f}
 .strip li img{width:100%;height:100%;object-fit:cover}
 @keyframes strip{from{transform:translateX(0)}to{transform:translateX(-50%)}}
