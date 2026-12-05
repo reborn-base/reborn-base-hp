@@ -354,4 +354,3 @@ footer nav a:last-child{color:#999}
 .kinds p{font-size:1.4rem;color:var(--sub,#666);margin-bottom:12px}
 .kinds ul{display:flex;flex-wrap:wrap;gap:8px}
 .kinds li{padding:8px 16px;border:1px solid var(--navy);color:var(--navy);font-size:1.4rem;line-height:1.4}
-.strip:hover ul{animation-play-state:paused}
